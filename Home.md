@@ -1,5 +1,0 @@
-# Svet Docs
-
-## Contents
-
-
